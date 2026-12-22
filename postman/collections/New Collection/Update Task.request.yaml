@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks/6b2a2267a2e27d3bcf771d90
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Postman Testing Updated\",\r
+
+    \  \"description\": \"Successfully testing Sruzen API\",\r
+
+    \  \"status\": \"In Progress\",\r
+
+    \  \"priority\": \"Medium\"\r
+
+    }"
+order: 3000
