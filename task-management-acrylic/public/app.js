@@ -1,4 +1,4 @@
-const API = "/api/tasks";
+const API = "https://sruzen.onrender.com/api/tasks";
 const grid = document.getElementById("taskGrid");
 const modal = document.getElementById("modalBackdrop");
 let currentStatus = "";
